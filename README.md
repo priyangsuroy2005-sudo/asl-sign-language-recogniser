@@ -184,3 +184,7 @@ The 99.2% figure is inflated, because very similar frames of the same person app
 
 - [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) by Google, for hand landmark detection
 - An ASL image dataset from Kaggle, for half of the static training samples
+
+## License
+
+The code is released under the [MIT License](LICENSE). It does not cover third-party material: the MediaPipe hand model (`models/hand_landmarker.task`) and the landmarks taken from the Kaggle dataset (`data/*_kaggle1_*.csv`) remain under their own terms.
